@@ -1,66 +1,54 @@
+import { UserPlus, Repeat, Trophy } from "lucide-react";
+
 function HowItWorks() {
   const steps = [
     {
-      number: "01",
+      icon: <UserPlus size={40} />,
       title: "Create Your Profile",
       description:
-        "Tell the community about the skills you have and the skills you want to learn."
+        "Showcase the skills you can teach and the skills you want to learn.",
     },
     {
-      number: "02",
-      title: "Find Skill Partners",
+      icon: <Repeat size={40} />,
+      title: "Exchange Skills",
       description:
-        "Browse through verified users and discover people with complementary skills."
+        "Connect with learners and mentors through AI-powered matching.",
     },
     {
-      number: "03",
-      title: "Start Learning",
-      description:
-        "Schedule sessions, chat, and exchange knowledge with your learning partner."
-    },
-    {
-      number: "04",
+      icon: <Trophy size={40} />,
       title: "Grow Together",
       description:
-        "Earn reviews, build your reputation, and continue learning new skills."
-    }
+        "Earn ratings, build trust, and become part of an amazing learning community.",
+    },
   ];
 
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-6xl mx-auto px-6">
-
-        <h2 className="text-4xl font-bold text-center text-blue-700">
+    <section className="bg-gray-50 py-20 px-6">
+      <div className="max-w-7xl mx-auto">
+        <h2 className="text-4xl font-bold text-center mb-14">
           How SkillSwap Works
         </h2>
 
-        <p className="text-center text-gray-600 mt-4">
-          Four simple steps to start your learning journey.
-        </p>
-
-        <div className="grid md:grid-cols-4 gap-8 mt-16">
-
-          {steps.map((step) => (
+        <div className="grid md:grid-cols-3 gap-8">
+          {steps.map((step, index) => (
             <div
-              key={step.number}
-              className="text-center bg-gray-50 rounded-xl shadow-md p-6 hover:shadow-xl transition"
+              key={index}
+              className="bg-white rounded-xl shadow-lg p-8 text-center hover:shadow-2xl transition"
             >
-              <div className="w-16 h-16 mx-auto rounded-full bg-blue-600 text-white flex items-center justify-center text-2xl font-bold">
-                {step.number}
+              <div className="text-blue-600 flex justify-center mb-5">
+                {step.icon}
               </div>
 
-              <h3 className="mt-6 text-xl font-semibold">
+              <h3 className="text-xl font-semibold mb-3">
                 {step.title}
               </h3>
 
-              <p className="mt-4 text-gray-600 text-sm">
+              <p className="text-gray-600">
                 {step.description}
               </p>
             </div>
           ))}
-
         </div>
-
       </div>
     </section>
   );

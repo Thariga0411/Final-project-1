@@ -1,30 +1,37 @@
+import { Link } from "react-router-dom";
+
 function Navbar() {
   return (
-    <nav className="bg-blue-600 text-white shadow-md">
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <nav className="bg-blue-600 text-white">
+      <div className="max-w-7xl mx-auto flex justify-between items-center p-4">
 
         {/* Logo */}
-        <h1 className="text-2xl font-bold">
-          SkillSwap
-        </h1>
+        <h1 className="text-2xl font-bold">SkillSwap</h1>
 
-        {/* Navigation Links */}
+        {/* Navigation */}
         <ul className="hidden md:flex gap-8">
-          <li className="cursor-pointer hover:text-gray-200">Home</li>
-          <li className="cursor-pointer hover:text-gray-200">Explore</li>
-          <li className="cursor-pointer hover:text-gray-200">About</li>
-          <li className="cursor-pointer hover:text-gray-200">Contact</li>
+          <li>Home</li>
+          <li>Explore</li>
+          <li>About</li>
+          <li>Contact</li>
+          
         </ul>
 
         {/* Buttons */}
         <div className="space-x-4">
-          <button className="px-4 py-2 rounded-lg hover:bg-blue-700">
+          <Link
+            to="/login"
+            className="px-4 py-2 rounded-lg hover:bg-blue-700"
+          >
             Login
-          </button>
+          </Link>
 
-          <button className="bg-white text-blue-600 px-4 py-2 rounded-lg font-semibold hover:bg-gray-100">
+          <Link
+            to="/register"
+            className="bg-white text-blue-600 px-4 py-2 rounded-lg font-semibold hover:bg-gray-100"
+          >
             Sign Up
-          </button>
+          </Link>
         </div>
 
       </div>

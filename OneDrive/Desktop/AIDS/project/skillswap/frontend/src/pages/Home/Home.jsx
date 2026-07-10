@@ -5,6 +5,8 @@ import HowItWorks from "../../components/HowItWorks";
 import logo from "../../assets/logo.png";
 import Statistics from "../../components/Statistics";
 import Testimonials from "../../components/Testimonials";
+import WhyChoose from "../../components/WhyChoose";
+import SkillCategories from "../../components/SkillCategories";
 import CTA from "../../components/CTA";
 import Footer from "../../components/Footer";
 function Home() {
@@ -58,8 +60,10 @@ function Home() {
       <HowItWorks />
       <Statistics />
       <Testimonials />
-      <CTA />
-      <Footer />
+      <WhyChoose />
+      <SkillCategories />
+       <CTA />
+       <Footer />
     </>
   );
 }

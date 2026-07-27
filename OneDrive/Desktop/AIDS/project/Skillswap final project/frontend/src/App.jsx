@@ -1,9 +1,7 @@
-import Login from "./pages/login.jsx";
+import Dashboard from "./pages/dashboard";
 
 function App() {
-  return (
-    <Login />
-  );
+  return <Dashboard />;
 }
 
 export default App;

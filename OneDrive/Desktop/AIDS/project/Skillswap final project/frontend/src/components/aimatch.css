@@ -1,0 +1,107 @@
+.match-section {
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.match-header {
+  background: #5b0000;
+  padding: 15px 25px;
+}
+
+.match-header h2 {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.match-container {
+  background: #d99cb4;
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  overflow-x: auto;
+}
+
+.match-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.match-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.mentor-card {
+  min-width: 260px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.mentor-card:hover {
+  transform: translateY(-5px);
+}
+
+.mentor-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: auto;
+  border: 4px solid #5b0000;
+}
+
+.mentor-card h3 {
+  margin-top: 15px;
+  color: #5b0000;
+  font-size: 22px;
+}
+
+.mentor-card p {
+  color: #666;
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+.mentor-card span {
+  display: block;
+  color: #444;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.mentor-card button {
+  width: 100%;
+  padding: 12px;
+  background: #dcd7ff;
+  color: #5b0000;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mentor-card button:hover {
+  background: #c8c0ff;
+}
+
+@media (max-width: 768px) {
+  .match-header h2 {
+    font-size: 26px;
+  }
+
+ .mentor-card{
+    min-width:320px;
+}
+
+  .mentor-img {
+    width: 90px;
+    height: 90px;
+  }
+}

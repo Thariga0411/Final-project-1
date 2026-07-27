@@ -1,0 +1,118 @@
+/* ================= EVENT SECTION ================= */
+
+.event-section {
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* ================= HEADER ================= */
+
+.section-header {
+  background: #5b0000;
+  padding: 15px 25px;
+}
+
+.section-header h2 {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ================= CONTAINER ================= */
+
+.event-container {
+  background: #d99cb4;
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  overflow-x: auto;
+}
+
+.event-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.event-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+/* ================= CARD ================= */
+
+.event-card {
+  min-width: 280px;
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ================= IMAGE ================= */
+
+.event-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ================= CONTENT ================= */
+
+.event-content {
+  padding: 18px;
+}
+
+.event-content h3 {
+  color: #5b0000;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.event-content p {
+  color: #666;
+  font-size: 15px;
+  line-height: 22px;
+  margin-bottom: 18px;
+}
+
+/* ================= BUTTON ================= */
+
+.event-content button {
+  width: 100%;
+  padding: 12px;
+  background: #dcd7ff;
+  color: #5b0000;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.event-content button:hover {
+  background: #c8c0ff;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .section-header h2 {
+    font-size: 26px;
+  }
+
+ .event-card{
+    min-width:320px;
+}
+  .event-card img {
+    height: 150px;
+  }
+
+}

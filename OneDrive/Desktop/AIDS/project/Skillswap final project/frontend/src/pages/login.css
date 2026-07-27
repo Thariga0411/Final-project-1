@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#5b0b00;
+}
+
+.container{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#5b0b00;
+
+}
+
+.login-box{
+
+    width:445px;
+
+    height:595px;
+
+    background:linear-gradient(
+    180deg,
+    #723333,
+    #944a61
+    );
+
+    border-radius:80px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+    padding:35px 28px;
+
+}
+
+.login-box h1{
+
+    text-align:center;
+
+    font-size:58px;
+
+    font-weight:700;
+
+    color:black;
+
+    margin-bottom:30px;
+
+}
+
+.login-box label{
+
+    display:block;
+
+    font-size:25px;
+
+    margin-bottom:10px;
+
+}
+
+.login-box input{
+
+    width:100%;
+
+    height:42px;
+
+    border:none;
+
+    outline:none;
+
+    background:white;
+
+    padding-left:15px;
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+}
+
+.login-btn{
+
+    width:82%;
+
+    height:62px;
+
+    margin:20px auto 8px;
+
+    display:block;
+
+    background:#ececec;
+
+    border:none;
+
+    border-radius:13px;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+}
+
+.login-box p{
+
+    text-align:center;
+
+    font-size:25px;
+
+    margin:5px 0;
+
+}
+
+.google-btn{
+
+    width:82%;
+
+    height:62px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#ececec;
+
+    border:none;
+
+    border-radius:13px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+}
+
+.google-btn img{
+
+    width:34px;
+
+}
